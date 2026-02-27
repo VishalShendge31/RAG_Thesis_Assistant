@@ -1,0 +1,8 @@
+# Create .gitkeep files to preserve directory structure
+
+touch data/raw_pdfs/.gitkeep
+touch data/processed/.gitkeep
+touch data/chroma_db/.gitkeep
+touch models/llm/.gitkeep
+touch models/embedding/.gitkeep
+touch logs/.gitkeep
